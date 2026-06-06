@@ -14,7 +14,6 @@ This repository contains the end-to-end data science project focused on predicti
 ## 📌 Project Overview
 The objective of this analysis is to evaluate various machine learning regression algorithms, examine the classical bias-variance trade-off, and derive actionable business insights from real estate features. 
 
-*   **Google Colab Notebook:** [Access Code Here](https://colab.research.google.com/drive/legQO4IfRnx1vhYlGelOnFRXGAGmVdJrJ?usp=sharing)
 *   **Dataset Source:** [Kaggle House Price Prediction Dataset](https://www.kaggle.com/datasets/muhamedumarjamil/house-price-prediction-dataset)
 
 ---
